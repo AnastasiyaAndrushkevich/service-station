@@ -1,0 +1,52 @@
+@use '../../styles/global.scss' as *;
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    padding: 5px 80px 5px 80px;
+    background: rgba($header-bg-color, 0.99);
+    width: 100%;
+    border-bottom: 1px solid rgba($border-default, 0.2);
+}
+
+.logoName {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: $menu-font-size;
+}
+
+.logo {
+    width: 70px;
+    height: auto;
+}
+
+.logoText {
+    font-weight: 500;
+}
+
+.menu {
+    display: flex;
+    gap: 40px;
+}
+
+.callblock {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.button {
+    border-radius: 10px;
+    border: none;
+    color: $text-color-light;
+    background: $text-button-color-accent-default;
+    padding: 10px 20px 10px 20px;
+    font-family: $font-main;
+    font-size: $button-font-size;
+    font-weight: 500;
+}

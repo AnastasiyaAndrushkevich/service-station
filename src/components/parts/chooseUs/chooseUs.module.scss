@@ -1,0 +1,147 @@
+@use '../../../styles/global.scss' as *;
+
+.servicesPrices {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 25px;
+    margin-bottom: 60px;
+}
+
+.namePart {
+    margin: 60px 0 0;
+    color: $text-button-color-accent-default;
+    font-size: $font-mini-size;
+    font-weight: $namePart-font-weight;
+}
+
+h1 {
+    width: 640px;
+}
+
+.columns {
+    display: grid;
+    grid-template-columns: repeat(2, 650px 550px);
+}
+
+
+.listItem {
+    display: grid;
+    grid-template-columns: repeat(2, auto);
+    border-bottom: 1px solid rgba($border-default, 0.2);
+    padding: 20px 0;
+}
+
+ul {
+    list-style: none;
+}
+
+.numberList {
+    color: $text-button-color-accent-default;
+    margin-right: 60px;
+}
+
+.nameList {
+    color: $text-color;
+    margin-bottom: 16px;
+}
+
+.mutedList {
+    color: $text-color-muted;
+    line-height: 1.5;
+}
+
+.statistics {
+    display: flex;
+    flex-direction: column;
+    align-self: start;
+    margin: -40px 0 0 40px;
+
+      background: $bg-color-container-dim;
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+    
+    padding: 40px 40px;
+    border-radius: 10px;
+    position: relative;
+    overflow: hidden;
+
+}
+.statistics::before {
+    content: "";
+    position: absolute;
+    top: -250px;
+    right: -220px;
+
+    width: 500px;
+    height: 700px;
+
+     background: radial-gradient(
+        circle,
+        rgba(238, 211, 162, 0.55), // $border-default
+        rgba(238, 211, 162, 0.20),
+        rgba(238, 211, 162, 0.08),
+        transparent 70%
+    );
+
+   filter: blur(90px);
+    z-index: 0;
+    pointer-events: none;
+}
+.statistics::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='140' height='140' filter='url(%23n)' opacity='0.4'/%3E%3C/svg%3E");
+
+    opacity: 0.9;
+    mix-blend-mode: soft-light;
+
+    pointer-events: none;
+    z-index: 1;
+}
+
+
+
+.namePartResult{
+    color: $text-color-muted;
+    font-size: $font-mini-size;
+    font-weight: $namePart-font-weight;
+   
+}
+
+.bigTextContainer {
+    display: flex;
+    margin: 100px 0 0 0;
+}
+.bigText {
+    font-size: $bigText-font-size;
+    color: $text-button-color-accent-default;
+    font-weight: 900;
+}
+.parcent{
+    font-size: $h2-font-size;
+    color: $text-color;
+   padding: 10px 0;
+}
+.smallText {
+    color: $text-color;
+    line-height: 1.5;
+    margin: -10px 0 100px 0;
+}
+
+hr{
+    border: 1px solid rgba($border-default, 0.2);
+}
+.numberBlock {
+    display: grid;
+    grid-template-columns: repeat(2, auto);
+    margin-top: 20px;
+    gap: 20px;
+}
+.numberStatistics {
+    color: $text-color;
+    font-size: $h2-font-size;
+    font-weight: 600;
+}

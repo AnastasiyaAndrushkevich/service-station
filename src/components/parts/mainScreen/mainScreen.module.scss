@@ -1,0 +1,108 @@
+@use '../../../styles/global.scss' as *;
+
+.mainScreen {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    margin: 60px 0;
+    gap: 25px;
+}
+
+.glowCircle {
+    position: absolute;
+    width: 600px;
+    height: 600px;
+    background: radial-gradient(circle,
+            rgba($text-button-color-accent-default, 0.4) 0%,
+            rgba($text-button-color-accent-default, 0) 80%);
+    filter: blur(200px);
+
+    top: -20px;
+    right: 20px;
+    z-index: 0;
+
+}
+
+.openingHours {
+    display: flex;
+    align-items: center;
+    font-size: $font-mini-size;
+    color: $text-color;
+    padding: 2px 8px;
+    border: 1px solid rgba($border-default, 0.2);
+    border-radius: 20px;
+    gap: 8px;
+}
+
+.openingHoursDot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: $openHours-color-open;
+    box-shadow: 0 0 5px $openHours-color-open;
+}
+
+.bigText {
+    font-size: $bigText-font-size;
+    color: $text-color;
+    font-weight: 900;
+}
+
+.bigTextTwo {
+    font-size: $bigText-font-size;
+    color: $text-button-color-accent-default;
+    font-weight: 800;
+    margin-top: -30px;
+}
+
+.mutedText {
+    max-width: 450px;
+    font-size: $body-font-size;
+    color: $text-color-muted;
+    line-height: 1.5;
+}
+
+.mutedTextmini {
+    font-size: $font-mini-size;
+    color: $text-color-muted;
+    }
+
+.buttonBlock {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    gap: 10px;
+}
+
+.buttonBorder {
+    background: transparent;
+    border: 1px solid rgba($border-default, 0.2);
+    color: $text-color;
+    border-radius: 10px;
+    padding: 20px 20px 20px 20px;
+    font-family: $font-main;
+    font-size: $button-font-size;
+    font-weight: 600;
+}
+
+.hr {
+    width: 100%;
+    height: 1px;
+    background: rgba($border-default, 0.2);
+    border: none;
+    margin: 25px 0;
+}
+
+.numberBlock {
+    display: grid;
+    grid-template-columns: repeat(3, 150px);
+}
+.numberStatistics {
+    color: $text-color;
+    font-size: $h2-font-size;
+    font-weight: 900;
+    }
+
+.accent {
+    color: $text-button-color-accent-default;
+}

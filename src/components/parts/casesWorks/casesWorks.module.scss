@@ -1,0 +1,22 @@
+@use '../../../styles/global.scss' as *;
+
+.casesWorks {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 25px;
+    margin-bottom: 60px;
+}
+
+.namePart {
+    color: $text-button-color-accent-default;
+    font-size: $font-mini-size;
+    font-weight: $namePart-font-weight;
+}
+
+.mutedText {
+    max-width: 500px;
+    font-size: $body-font-size;
+    color: $text-color-muted;
+    line-height: 1.5;
+}

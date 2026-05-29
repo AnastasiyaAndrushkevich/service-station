@@ -1,0 +1,13 @@
+@use './styles/global.scss' as *;
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+   font-family: $font-main;
+  background-color: $main-bg-color;
+  color: $text-color;
+  font-size: $body-font-size;
+  }

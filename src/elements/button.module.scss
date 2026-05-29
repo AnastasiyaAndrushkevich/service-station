@@ -1,0 +1,11 @@
+@use '../styles/global.scss' as *;
+.button {
+    border-radius: 10px;
+    border: none;
+    color: $text-color-light;
+    background: $text-button-color-accent-default;
+    padding: 20px 20px 20px 20px;
+    font-family: $font-main;
+    font-size: $button-font-size;
+    font-weight: 600;
+}
