@@ -20,3 +20,74 @@
     color: $text-color-muted;
     line-height: 1.5;
 }
+
+.caseTable {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.caseTableItem {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    align-items: start;
+    border: 1px solid rgba($border-default, 0.2);
+    border-radius: 20px;
+}
+
+.caseImage {
+    width: 600px;
+    height: auto;
+    border-radius: 20px 20px 0 0;
+}
+
+.caseTableItemText {
+    display: flex;
+    flex-direction: column;
+    margin: 0 20px 20px;
+    gap: 15px;
+}
+
+.caseTableItemNameCar {
+    font-size: $font-mini-size;
+    color: $text-color-muted;
+    font-weight: $namePart-font-weight;
+}
+
+.caseTableItemName {
+    font-size: $mini-articale-font-size;
+}
+
+.caseTableItemDescription {
+    font-size: $body-font-size;
+    color: $text-color-muted;
+    line-height: 1.5;
+}
+
+hr {
+    border: none;
+    border-top: 1px solid rgba($border-default, 0.2);
+    margin: 0;
+}
+
+.caseTableFooter {
+    display: flex;
+    gap: 20px;
+}
+
+.caseTableFooterItem {
+    display: flex;
+    flex-direction: column;
+    gap: -2px;
+}
+
+.caseTableFooterItemName {
+    font-size: $mini-articale-font-size;
+    font-weight: $namePart-font-weight;
+}
+
+.caseTableFooterItemDescription {
+    font-size: $font-mini-size;
+    color: $text-color-muted;
+}

@@ -1,0 +1,79 @@
+@use '../../../styles/global.scss' as *;
+
+.equipment {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 25px;
+    padding-top: 60px;
+    margin-bottom: 60px;
+}
+
+.namePart {
+    color: $text-button-color-accent-default;
+    font-size: $font-mini-size;
+    font-weight: $namePart-font-weight;
+}
+
+.mutedText {
+    max-width: 600px;
+    font-size: $body-font-size;
+    color: $text-color-muted;
+    line-height: 1.5;
+}
+
+.tableEquipment {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.cardOneColomn {
+    border-radius: 20px;
+    background: linear-gradient(180deg,
+            $bg-color-container-dim 0%,
+            $main-bg-color 100%);
+}
+
+.equipmentImage {
+    width: 100%;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.equipmentImageFour {
+    width: 70%;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.equipmentNameOne {
+    font-size: $mini-articale-font-size;
+    margin: 0 20px;
+}
+
+.equipmentDescription {
+    font-size: $body-font-size;
+    color: $text-color-muted;
+    margin: 5px 20px 20px;
+}
+
+.cardTwoColomn {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.miniCard {
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+background: linear-gradient(180deg,
+            $bg-color-container-dim 0%,
+            $main-bg-color 100%);
+}
