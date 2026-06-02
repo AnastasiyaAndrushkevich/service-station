@@ -39,7 +39,7 @@ function HowWeWork() {
           <h2 className={s.nameList}>Сдача и гарантия</h2>
           <p className={s.mutedText}>Тест-драйв, заключительный отчёт, передача ключей и гарантийного талона. Бесплатный контроль через 500 км.</p>
           <p className={s.timeText}>ГАРАНТИЯ ДО 2 ЛЕТ</p>
-        </div>`
+        </div>
 
 
       </div>
