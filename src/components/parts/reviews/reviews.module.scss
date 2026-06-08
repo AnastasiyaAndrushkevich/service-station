@@ -14,80 +14,176 @@
     font-weight: $namePart-font-weight;
 }
 
-.mutedText {
-    max-width: 600px;
-    font-size: $body-font-size;
-    color: $text-color-muted;
-    line-height: 1.5;
+.reviewsName {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
 }
 
-.caseTable {
+.reviewsRating {
     display: grid;
-    grid-template-columns: repeat(2, 1fr);
+    grid-template-columns: 900px 90px 1fr;
+}
+
+.ItemValue {
+    font-size: 50px;
+    font-weight: $namePart-font-weight;
+}
+
+.reviewsSrars {
+    font-size: $font-mini-size;
+    color: $text-color-muted;
+    display: flex;
+    flex-direction: column;
+}
+
+.stars {
+    color: $text-button-color-accent-default;
+    font-size: $button-font-size;
+}
+
+.reviewsColumn {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
     gap: 20px;
 }
 
-.caseTableItem {
-    display: flex;
-    flex-direction: column;
-    gap: 25px;
-    align-items: start;
+.reviewCard {
+    padding: 20px;
     border: 1px solid rgba($border-default, 0.2);
     border-radius: 20px;
 }
 
-.caseImage {
-    width: 600px;
-    height: auto;
-    border-radius: 20px 20px 0 0;
-}
-
-.caseTableItemText {
+.reviewCustomer {
     display: flex;
-    flex-direction: column;
-    margin: 0 20px 20px;
-    gap: 15px;
-}
-
-.caseTableItemNameCar {
-    font-size: $font-mini-size;
-    color: $text-color-muted;
-    font-weight: $namePart-font-weight;
-}
-
-.caseTableItemName {
-    font-size: $mini-articale-font-size;
-}
-
-.caseTableItemDescription {
+    align-items: center;
+    margin-bottom: 15px;
     font-size: $body-font-size;
-    color: $text-color-muted;
     line-height: 1.5;
 }
 
-hr {
-    border: none;
-    border-top: 1px solid rgba($border-default, 0.2);
-    margin: 0;
+.nameCustomer {
+    display: grid;
+    grid-template-columns: repeat(3, auto);
+    margin-top: 15px;
+    align-items: center;
+    gap: 10px;
 }
 
-.caseTableFooter {
+.photoCustomerOne {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background: linear-gradient(135deg,
+            #7b2ff7 0%,
+            #f107a3 50%,
+            #c471f5 100%);
     display: flex;
-    gap: 20px;
-}
-
-.caseTableFooterItem {
-    display: flex;
-    flex-direction: column;
-    gap: -2px;
-}
-
-.caseTableFooterItemName {
-    font-size: $mini-articale-font-size;
+    align-items: center;
+    justify-content: center;
+    color: $text-color;
+    font-size: $button-font-size;
     font-weight: $namePart-font-weight;
 }
 
-.caseTableFooterItemDescription {
+.photoCustomerTwo {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background: linear-gradient(135deg,
+            #00e5ff 0%,
+            #00bcd4 50%,
+            #2196f3 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: $text-color;
+    font-size: $button-font-size;
+    font-weight: $namePart-font-weight;
+}
+
+.photoCustomerThree {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background: linear-gradient(135deg,
+            #d1006f 0%,
+            #ff2d95 50%,
+            #ffb3d9 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: $text-color;
+    font-size: $button-font-size;
+    font-weight: $namePart-font-weight;
+}
+
+.photoCustomerFour {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background: linear-gradient(135deg,
+            #00c853 0%,
+            #00e676 50%,
+            #00bcd4 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: $text-color;
+    font-size: $button-font-size;
+    font-weight: $namePart-font-weight;
+}
+
+.photoCustomerFive {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background: linear-gradient(135deg,
+            #e3c387 0%,
+            #ecc261 50%,
+            #d8943a 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: $text-color;
+    font-size: $button-font-size;
+    font-weight: $namePart-font-weight;
+}
+
+.photoCustomerSix {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background: linear-gradient(135deg,
+            #00c9a7 0%,
+            #00d4ff 50%,
+            #7ee8fa 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: $text-color;
+    font-size: $button-font-size;
+    font-weight: $namePart-font-weight;
+}
+
+.nameCustomerInfo {
+    display: flex;
+    flex-direction: column;
+    font-size: $font-mini-size;
+    line-height: 1.5;
+}
+
+.nameCustomerName {
+    font-weight: $namePart-font-weight;
+}
+
+.nameCustomerCar {
+    color: $text-color-muted;
+    line-height: 1.1;
+}
+
+.rewiewService {
     font-size: $font-mini-size;
     color: $text-color-muted;
+    justify-self: end;
 }
