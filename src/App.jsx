@@ -8,6 +8,7 @@ import HowWeWork from './components/parts/howWeWork/howWeWork'
 import CasesWorks from './components/parts/casesWorks/casesWorks'
 import Equipment from './components/parts/equipment/equipment'
 import Reviews from './components/parts/reviews/reviews'
+import HowFindUs from './components/parts/howFindUs/howFindUs'
 
 function App() {
 
@@ -55,6 +56,14 @@ function App() {
           <Reviews />
         </div>
         <hr className='full-line' />
+
+        <section className='howFindUsSection'>
+          <div className='container'>
+            <HowFindUs />
+          </div>
+          <hr className='full-line' />
+        </section>
+
 
       </main>
       <footer>fffbfgbfbg</footer>

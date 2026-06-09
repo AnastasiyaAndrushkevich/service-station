@@ -1,0 +1,82 @@
+@use '../../../styles/global.scss' as *;
+
+.howFindUs {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 25px;
+    padding: 60px 0;
+}
+
+.namePart {
+    color: $text-button-color-accent-default;
+    font-size: $font-mini-size;
+    font-weight: $namePart-font-weight;
+    letter-spacing: 2px;
+
+}
+
+.tableFindUs {
+    display: grid;
+    grid-template-columns: 550px 1fr;
+    gap: 30px;
+}
+
+.oneColomn {
+    display: flex;
+    flex-direction: column;
+    background-color: $main-bg-color;
+    padding: 30px;
+    border-radius: 20px;
+}
+
+.nameSTO {
+    color: $text-color;
+    font-size: $h2-font-size;
+    font-weight: $namePart-font-weight;
+    margin-bottom: 4px;
+}
+
+.mutedText {
+    color: $text-color-muted;
+    font-size: $body-font-size;
+}
+
+.list {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.listItem {
+    display: grid;
+    grid-template-columns: 50px 1fr;
+    border-top: 1px solid rgba($border-default, 0.2);
+    padding: 20px 0;
+}
+
+.iconStyle {
+    color: $text-button-color-accent-default;
+    font-size: 24px;
+}
+
+.nameList {
+    color: $text-color-muted;
+    font-size: $font-mini-size;
+    margin-bottom: 8px;
+    letter-spacing: 2px;
+    font-weight: $namePart-font-weight;
+}
+
+.adresList {
+    color: $text-color;
+    font-size: $body-font-size;
+}
+
+.mapImage {
+    width: 620px;
+    height: 575px;
+    border-radius: 20px;
+    border: 1px solid rgba($border-default, 0.2);
+}
